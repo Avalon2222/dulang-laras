@@ -47,7 +47,11 @@ export function Header() {
     if (!("IntersectionObserver" in window)) return;
     const observer = new IntersectionObserver(
       (entries) => {
-        for (const entry of entries) if (entry.isIntersecting) setActive(entry.target.id);
+        for (const entry of entries) {
+          const id = entry.target.id;
+          if (entry.isIntersecting) setActive(id);
+          else setActive((current) => (current === id ? "" : current));
+        }
       },
       { rootMargin: "-45% 0px -50% 0px" },
     );
