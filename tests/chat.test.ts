@@ -265,6 +265,8 @@ test("model output is cleaned and wrapped with checked cards", () => {
   assert.equal(cleanReply("<think>hmm</think>Halo [catatan sistem: x] Kak"), "Halo  Kak");
   assert.equal(houseStyle("Admin online sampai 17:00 ya Kak", "id"), "Admin online sampai 17.00 ya Kak");
   assert.equal(houseStyle("Sure, Kak! We deliver.", "en"), "Sure! We deliver.");
+  assert.equal(houseStyle("Sudah ditambahkan ke quote ya Kak.", "id"), "Sudah ditambahkan ke penawaran ya Kak.");
+  assert.equal(houseStyle("It is in your quote now.", "en"), "It is in your quote now.");
   assert.deepEqual(offeredItems("Coba **Nasi Box Ayam Bakar Madu** atau **Tumpeng Kenduri**."), ["nb-ayam-bakar", "tp-kenduri"]);
   assert.deepEqual(offeredItems("Harganya **Rp38.000**."), []);
   const offer = finish("Coba **Nasi Box Ayam Bakar Madu**.", [], user("rekomendasi dong"), "id");

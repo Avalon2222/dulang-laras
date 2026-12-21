@@ -68,10 +68,10 @@ export function cleanReply(text: unknown): string {
     .trim();
 }
 
-/** House style: Indonesian replies write times as 10.00, never 10:00. English replies don't say "Kak". */
+/** House style: Indonesian replies write times as 10.00, never 10:00, and say "penawaran", not "quote". English replies don't say "Kak". */
 export function houseStyle(reply: string, lang: Lang): string {
   if ((detectLang(reply) ?? lang) !== "id") return reply.replace(/,?\s+Kak\b(?=[!.,?])/g, "").replace(/\bKak,?\s+/g, "").replace(/^[a-z]/, (letter) => letter.toUpperCase());
-  return reply.replace(/\b([01]?\d|2[0-3]):([0-5]\d)\b/g, "$1.$2");
+  return reply.replace(/\b([01]?\d|2[0-3]):([0-5]\d)\b/g, "$1.$2").replace(/\bquote\b/gi, "penawaran");
 }
 
 /** Items the reply offers: names in bold first, else any menu name it mentions. At most four. */
