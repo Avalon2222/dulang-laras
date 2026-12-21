@@ -55,7 +55,7 @@ Ketersediaan tanggal di demo ini disimulasikan (`src/lib/dates.ts`). Di website 
 Laras membaca data yang sama dengan website, jadi harga, minimal order dan ongkir tidak pernah beda.
 
 - **Mode cepat** (default, tanpa API key): aturan di `src/lib/chat/quick.ts`. Paham permintaan seperti "acara kantor 50 orang, budget 50 ribu per orang", "30 nasi box ayam bakar sama 30 teh melati", "tanggal 17 Januari bisa?", "ongkir ke Bekasi berapa?", dan pertanyaan soal pembayaran, pembatalan, halal, test food serta jam admin.
-- **Mode AI**: isi `GROQ_API_KEY` di environment variable. Model bahasa menjawab lebih luwes dan memanggil tool untuk memasukkan pesanan ke penawaran. Kartu menu, harga dan isi penawaran tetap diambil dari data, bukan dari karangan model. Kalau model sedang sibuk, chat otomatis kembali ke mode cepat.
+- **Mode AI**: isi `GROQ_API_KEY` di environment variable. Model bahasa (Groq `gpt-oss-120b`, dengan cadangan `gpt-oss-20b` dan `qwen3.8-27b`) menjawab lebih luwes dan memanggil tool untuk memasukkan pesanan ke penawaran. Kartu menu, harga dan isi penawaran tetap diambil dari data, bukan dari karangan model. Kalau model sedang sibuk, chat otomatis kembali ke mode cepat.
 - Percakapan hanya disimpan di browser pengunjung. API cuma menerima permintaan dari website sendiri dan dibatasi 30 pesan per 10 menit per pengunjung.
 
 ## Stack
