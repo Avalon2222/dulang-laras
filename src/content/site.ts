@@ -21,7 +21,7 @@ export type Zone = {
 export const site = {
   name: "Dulang Laras Catering",
   shortName: "Dulang Laras",
-  url: "https://dulang-laras.vercel.app",
+  url: "https://dulanglaras.adfastones.com",
   tagline: {
     id: "Hidangan Nusantara yang tersaji rapi, dari rapat kecil sampai resepsi besar.",
     en: "Indonesian food served with care, from small meetings to big receptions.",

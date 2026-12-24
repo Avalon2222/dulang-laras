@@ -4,7 +4,7 @@
 
 > **Proyek konsep.** Dulang Laras Catering adalah bisnis fiktif. Website ini dibuat oleh [ADFA STONES](https://adfastones.com) untuk menunjukkan seperti apa website katering yang siap menerima pesanan setiap hari.
 
-🔗 **Live:** https://dulang-laras.vercel.app
+🔗 **Live:** https://dulanglaras.adfastones.com
 
 ![Halaman utama Dulang Laras](docs/home.webp)
 
