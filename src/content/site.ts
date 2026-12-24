@@ -81,7 +81,7 @@ export const site = {
   },
   agency: {
     name: "ADFA STONES",
-    url: "https://adfa-stones.vercel.app",
+    url: "https://adfastones.com",
   },
 };
 

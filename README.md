@@ -2,7 +2,7 @@
 
 **Website katering yang menjawab "berapa totalnya?" sebelum pelanggan sempat bertanya.** Pilih paket, hitung estimasi sendiri, cek tanggal, lalu kirim penawaran yang sudah rapi ke WhatsApp admin. Ada asisten chat yang bisa menyusun menu untuk 50 sampai 3.000 tamu.
 
-> **Proyek konsep.** Dulang Laras Catering adalah bisnis fiktif. Website ini dibuat oleh [ADFA STONES](https://adfa-stones.vercel.app) untuk menunjukkan seperti apa website katering yang siap menerima pesanan setiap hari.
+> **Proyek konsep.** Dulang Laras Catering adalah bisnis fiktif. Website ini dibuat oleh [ADFA STONES](https://adfastones.com) untuk menunjukkan seperti apa website katering yang siap menerima pesanan setiap hari.
 
 🔗 **Live:** https://dulang-laras.vercel.app
 
