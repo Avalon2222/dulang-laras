@@ -280,9 +280,9 @@ test("model output is cleaned and wrapped with checked cards", () => {
 });
 
 test("the chat API only answers its own site and limits each visitor", () => {
-  assert.equal(originAllowed(new Headers({ origin: "https://dulang-laras.vercel.app", host: "dulang-laras.vercel.app" })), true);
-  assert.equal(originAllowed(new Headers({ origin: "https://evil.example", host: "dulang-laras.vercel.app" })), false);
-  assert.equal(originAllowed(new Headers({ host: "dulang-laras.vercel.app" })), false);
+  assert.equal(originAllowed(new Headers({ origin: "https://dulanglaras.adfastones.com", host: "dulanglaras.adfastones.com" })), true);
+  assert.equal(originAllowed(new Headers({ origin: "https://evil.example", host: "dulanglaras.adfastones.com" })), false);
+  assert.equal(originAllowed(new Headers({ host: "dulanglaras.adfastones.com" })), false);
   let last = rateLimit("203.0.113.7", 1000);
   for (let i = 0; i < 30; i++) last = rateLimit("203.0.113.7", 1000);
   assert.equal(last.blocked, true);
