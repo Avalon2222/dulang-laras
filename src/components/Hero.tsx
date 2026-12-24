@@ -25,7 +25,7 @@ export function Hero() {
   const earliest = now ? formatDate(nextOpenDate(earliestDate(2, now)), lang, { short: true }) : null;
 
   return (
-    <section className="hero" id="top">
+    <section className="hero">
       <div className="wrap hero-grid">
         <div className="hero-copy">
           <p className="hero-badge">
