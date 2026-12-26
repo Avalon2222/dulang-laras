@@ -23,6 +23,8 @@ const description =
   "Nasi box, prasmanan, tumpeng dan pondokan untuk rapat, syukuran dan resepsi. Hitung estimasi sendiri, cek tanggal, lalu kirim penawaran lewat WhatsApp. Proyek konsep oleh ADFA STONES.";
 
 export const metadata: Metadata = {
+  // Demo untuk bisnis fiktif, jadi tidak perlu muncul di mesin pencari.
+  robots: { index: false, follow: false },
   metadataBase: new URL(site.url),
   title,
   description,
